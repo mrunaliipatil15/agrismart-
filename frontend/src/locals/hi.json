@@ -1,0 +1,16 @@
+{
+  "nav": {
+    "dashboard": "डैशबोर्ड",
+    "schemes": "सरकारी योजनाएं",
+    "logout": "लॉगआउट"
+  },
+  "dashboard": {
+    "welcome": "स्वागत है, {{name}}",
+    "climate_title": "जलवायु जानकारी",
+    "climate_desc": "वास्तविक समय मौसम जानकारी और सिंचाई मार्गदर्शन"
+  },
+  "schemes": {
+    "title": "सरकारी योजनाएं",
+    "search_placeholder": "अपना राज्य चुनें..."
+  }
+}

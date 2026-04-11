@@ -1,0 +1,16 @@
+{
+  "nav": {
+    "dashboard": "Dashboard",
+    "schemes": "Gov Schemes",
+    "logout": "Logout"
+  },
+  "dashboard": {
+    "welcome": "Welcome back, {{name}}",
+    "climate_title": "Climate Intelligence",
+    "climate_desc": "Real-time weather insights & irrigation guidance"
+  },
+  "schemes": {
+    "title": "Government Schemes",
+    "search_placeholder": "Select your state..."
+  }
+}
